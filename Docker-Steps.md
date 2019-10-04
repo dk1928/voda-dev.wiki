@@ -1,0 +1,8 @@
+Welcome to the voda-dev wiki!
+sudo yum install -y yum-utils device-mapper-persistent-data lvm2
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+sudo yum install -y docker-ce docker-ce-cli containerd.io
+sudo systemctl start docker
+docker --version
+sudo docker run hello-world
+sudo chown centos:users /var/run/docker.sock
